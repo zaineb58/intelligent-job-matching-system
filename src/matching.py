@@ -12,6 +12,7 @@ from src.skill_extractor import normalize_skill
 
 MatchMethod = Literal["tfidf", "embedding"]
 DEFAULT_EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+RANDOM_SEED = 42
 SIMILARITY_WEIGHT = 0.65
 SKILL_COVERAGE_WEIGHT = 0.35
 

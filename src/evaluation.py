@@ -46,6 +46,9 @@ def evaluate_labeled_pairs(
     unknown_ids = set(labels["job_id"]) - job_ids
     if unknown_ids:
         raise ValueError(f"Relevance labels reference unknown jobs: {', '.join(sorted(unknown_ids))}")
+    relevance_values = set(labels["relevant"].astype(str).str.strip())
+    if relevance_values - {"0", "1"}:
+        raise ValueError("Relevance labels must be 0 or 1.")
 
     per_candidate = []
     for candidate_id, group in labels.groupby("candidate_id", sort=True):

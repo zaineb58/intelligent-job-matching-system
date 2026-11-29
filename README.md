@@ -39,11 +39,32 @@ python -m pip install --upgrade pip
 python -m pip install -e ".[dev]"
 ```
 
+For the checked-in dependency set, install with:
+
+```powershell
+python -m pip install -r requirements.txt
+python -m pip install -e .
+```
+
 Start the app:
 
 ```powershell
 streamlit run app.py
 ```
+
+Linux/macOS:
+
+```bash
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -e ".[dev]"
+streamlit run app.py
+```
+
+The application requires Python 3.11. The evaluated code uses the fixed seed
+`42` where randomness is supported. The label and job files are local inputs;
+no API keys or external job-service credentials are required.
 
 The first semantic matching run downloads
 `sentence-transformers/all-MiniLM-L6-v2`; TF-IDF does not need that model
@@ -108,3 +129,10 @@ provided.
 
 More detail is in [`docs/data.md`](docs/data.md) and
 [`docs/architecture.md`](docs/architecture.md).
+
+## Repository maintenance
+
+Use [`CONTRIBUTING.md`](CONTRIBUTING.md) for development setup and contribution
+guidelines. The MIT [`LICENSE`](LICENSE) applies to the repository. A
+screenshot is not bundled because the interface depends on a local PDF chosen
+by the user and such a PDF is not part of the sample dataset.
