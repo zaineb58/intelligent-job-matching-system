@@ -1,0 +1,19 @@
+candidate_id,cv_text,job_id,relevant
+candidate-analyst,"Junior analyst with Python, SQL, pandas, Excel, and dashboard experience. Used descriptive statistics to explain business trends.",DS-001,1
+candidate-analyst,"Junior analyst with Python, SQL, pandas, Excel, and dashboard experience. Used descriptive statistics to explain business trends.",DS-002,1
+candidate-analyst,"Junior analyst with Python, SQL, pandas, Excel, and dashboard experience. Used descriptive statistics to explain business trends.",DS-003,0
+candidate-analyst,"Junior analyst with Python, SQL, pandas, Excel, and dashboard experience. Used descriptive statistics to explain business trends.",DE-001,0
+candidate-analyst,"Junior analyst with Python, SQL, pandas, Excel, and dashboard experience. Used descriptive statistics to explain business trends.",BE-001,0
+candidate-analyst,"Junior analyst with Python, SQL, pandas, Excel, and dashboard experience. Used descriptive statistics to explain business trends.",PM-001,1
+candidate-ml,"Graduate project on machine learning and NLP using Python, scikit-learn, spaCy, and transformers. Evaluated text classification models.",DS-001,0
+candidate-ml,"Graduate project on machine learning and NLP using Python, scikit-learn, spaCy, and transformers. Evaluated text classification models.",DS-002,1
+candidate-ml,"Graduate project on machine learning and NLP using Python, scikit-learn, spaCy, and transformers. Evaluated text classification models.",DS-003,1
+candidate-ml,"Graduate project on machine learning and NLP using Python, scikit-learn, spaCy, and transformers. Evaluated text classification models.",DE-001,0
+candidate-ml,"Graduate project on machine learning and NLP using Python, scikit-learn, spaCy, and transformers. Evaluated text classification models.",BE-001,0
+candidate-ml,"Graduate project on machine learning and NLP using Python, scikit-learn, spaCy, and transformers. Evaluated text classification models.",PM-001,0
+candidate-backend,"Backend developer with Python, REST API, Git, SQL, Docker, and AWS experience. Built and tested web services.",DS-001,0
+candidate-backend,"Backend developer with Python, REST API, Git, SQL, Docker, and AWS experience. Built and tested web services.",DS-002,1
+candidate-backend,"Backend developer with Python, REST API, Git, SQL, Docker, and AWS experience. Built and tested web services.",DS-003,0
+candidate-backend,"Backend developer with Python, REST API, Git, SQL, Docker, and AWS experience. Built and tested web services.",DE-001,1
+candidate-backend,"Backend developer with Python, REST API, Git, SQL, Docker, and AWS experience. Built and tested web services.",BE-001,1
+candidate-backend,"Backend developer with Python, REST API, Git, SQL, Docker, and AWS experience. Built and tested web services.",PM-001,0

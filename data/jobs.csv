@@ -1,0 +1,7 @@
+job_id,title,description,required_skills,optional_skills,experience_level,location,job_category
+DS-001,Junior Data Analyst,"Analyze business datasets, build dashboards, and communicate trends to product and operations teams.","[""Python"",""SQL"",""Pandas"",""Data Visualization""]","[""Statistics"",""Tableau"",""Excel""]",Junior,Remote,Data
+DS-002,Machine Learning Engineer,"Develop and evaluate machine-learning pipelines, prepare data, and deploy reliable model services.","[""Python"",""Scikit-learn"",""Machine Learning"",""SQL""]","[""Docker"",""AWS"",""Statistics""]",Mid,Hybrid,Machine Learning
+DS-003,NLP Research Assistant,"Prepare text corpora, develop NLP experiments, and evaluate language-processing methods.","[""Python"",""NLP"",""Machine Learning""]","[""spaCy"",""Transformers"",""Statistics""]",Junior,Remote,Machine Learning
+DE-001,Data Engineer,"Build batch data pipelines and maintain analytical data stores for internal customers.","[""Python"",""SQL"",""Data Engineering""]","[""Docker"",""AWS"",""Apache Spark""]",Mid,On-site,Data
+BE-001,Backend Software Developer,"Design and maintain APIs and backend services with a focus on testing and reliability.","[""Python"",""REST APIs"",""Git""]","[""Docker"",""SQL"",""AWS""]",Mid,Remote,Software Engineering
+PM-001,Technical Product Analyst,"Translate product questions into measurable analyses and present recommendations to stakeholders.","[""SQL"",""Data Visualization"",""Communication""]","[""Python"",""Statistics"",""Product Analytics""]",Junior,Hybrid,Product
